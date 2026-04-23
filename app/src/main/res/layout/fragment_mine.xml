@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    android:background="#f5f5f5"
+    >
+    <ImageView
+
+        android:id="@+id/top_bg"
+        android:layout_width="match_parent"
+        android:layout_height="167dp"
+        android:scaleType="fitXY"
+        android:src="@drawable/index_top_bg"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:fitsSystemWindows="true"
+        android:id="@+id/profile_layout"
+        android:layout_marginTop="10dp"
+        android:layout_width="match_parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:layout_marginStart="16dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            android:id="@+id/avatar"
+
+            android:src="@drawable/avatar"
+            android:layout_width="54dp"
+            android:layout_height="54dp"/>
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:id="@+id/profile_view"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toEndOf="@id/avatar"
+            android:layout_marginStart="16dp"
+            app:layout_constraintEnd_toStartOf="@id/profile_arrow"
+            android:orientation="vertical"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:textStyle="bold"
+                android:textColor="#333"
+                android:textSize="16sp"
+                android:text="李智恒"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:layout_marginTop="6dp"
+                android:textSize="12sp"
+                android:textColor="#666"
+                android:text="lizhiheng@bjhanmi.com.cn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <ImageView
+            android:padding="16dp"
+            android:id="@+id/profile_arrow"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:layout_width="wrap_content"
+            android:src="@drawable/arrow_right_black"
+            android:layout_height="wrap_content"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <com.qmuiteam.qmui.layout.QMUILinearLayout
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="19dp"
+        android:padding="15dp"
+        app:layout_constraintTop_toBottomOf="@id/profile_layout"
+        android:layout_width="match_parent"
+        android:orientation="vertical"
+        android:background="#fff"
+        app:qmui_radius="16dp"
+        android:layout_height="wrap_content">
+
+        <com.hanmi.mos.mine.ListItemView
+            app:hm_title="专属咨询"
+            app:hm_icon_src="@drawable/consult_icon"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"/>
+        <com.hanmi.mos.mine.ListItemView
+            app:hm_title="意见反馈"
+            app:hm_icon_src="@drawable/feedback_icon"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"/>
+
+        <com.hanmi.mos.mine.ListItemView
+            android:id="@+id/message_view"
+            app:hm_title="消息中心"
+            app:hm_icon_src="@drawable/message_icon"
+            app:hm_dot="true"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"/>
+        <com.hanmi.mos.mine.ListItemView
+            app:hm_title="设置"
+            app:hm_icon_src="@drawable/setting_icon"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"/>
+
+        
+
+
+    </com.qmuiteam.qmui.layout.QMUILinearLayout>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

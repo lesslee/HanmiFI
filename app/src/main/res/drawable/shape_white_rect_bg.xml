@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 1. 底部白色背景（可根据需要替换颜色） -->
+    <item>
+        <shape>
+            <solid android:color="@android:color/white" />
+        </shape>
+    </item>
+
+    <!-- 2. 顶部渐变阴影：从深到浅，自上而下 -->
+    <item>
+        <shape>
+            <gradient
+                android:startColor="#26000000"
+            android:endColor="#00000000"
+            android:angle="90" />           <!-- 270° 表示从上到下渐变 -->
+        </shape>
+    </item>
+</layer-list>

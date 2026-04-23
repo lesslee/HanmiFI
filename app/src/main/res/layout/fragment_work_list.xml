@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#f5f5f5"
+    android:orientation="vertical">
+
+    <com.hjq.bar.TitleBar
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fitsSystemWindows="true"
+        app:leftIcon="@null"
+        android:background="#fff"
+        app:lineVisible="false"
+        app:title="工作台" />
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+
+        android:layout_width="match_parent"
+        android:background="#fff"
+        android:orientation="vertical"
+        android:layout_height="wrap_content">
+        <Space
+            android:layout_width="wrap_content"
+            android:layout_height="16dp"/>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+
+        android:paddingHorizontal="16dp"
+
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:id="@+id/search_layout"
+            android:layout_marginEnd="12dp"
+            app:layout_constraintEnd_toStartOf="@id/filter_btn"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:gravity="center_vertical"
+            android:background="#f7f7f7"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="4dp"
+            >
+
+            <ImageView
+
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/search_icon" />
+
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/search"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginStart="12dp"
+                android:textSize="12sp"
+                android:textColorHint="#ccc"
+                android:textColor="#3d3d3d"
+                android:background="@android:color/transparent"
+                android:hint="请输入活动编号、会场地址或餐厅名称" />
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <TextView
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+          android:id="@+id/filter_btn"
+            android:layout_width="wrap_content"
+            android:text="筛选"
+            android:textColor="#3d3d3d"
+            android:textSize="12sp"
+            android:layout_height="wrap_content"
+            app:drawableTopCompat="@drawable/filter_icon" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+    <com.qmuiteam.qmui.widget.tab.QMUITabSegment2
+        android:id="@+id/tab_segment"
+        android:layout_width="match_parent"
+        android:layout_height="60dp" />
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+
+
+
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

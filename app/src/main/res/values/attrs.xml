@@ -1,0 +1,41 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+
+    <attr name="hm_clip_bg_color" format="reference|color" />
+    <attr name="hm_left_top_radius" format="reference|dimension" />
+    <attr name="hm_left_bottom_radius" format="reference|dimension" />
+    <attr name="hm_right_top_radius" format="reference|dimension" />
+    <attr name="hm_right_bottom_radius" format="reference|dimension" />
+    <attr name="hm_left_radius" format="reference|dimension" />
+    <attr name="hm_right_radius" format="reference|dimension" />
+    <attr name="hm_top_radius" format="reference|dimension" />
+    <attr name="hm_bottom_radius" format="reference|dimension" />
+    <attr name="hm_radius" format="reference|dimension" />
+    <attr name="hm_border_width" format="reference|dimension" />
+    <attr name="hm_border_color" format="reference|color" />
+
+
+    <declare-styleable name="RoundedTextView">
+        <attr name="hm_clip_bg_color"  />
+        <attr name="hm_left_top_radius"  />
+        <attr name="hm_left_bottom_radius"  />
+        <attr name="hm_right_top_radius"  />
+        <attr name="hm_right_bottom_radius"/>
+        <attr name="hm_left_radius"  />
+        <attr name="hm_right_radius" />
+        <attr name="hm_top_radius" />
+        <attr name="hm_bottom_radius" />
+        <attr name="hm_radius" />
+        <attr name="hm_border_width" />
+        <attr name="hm_border_color" />
+        <attr name="hm_circle" format="boolean"/>
+    </declare-styleable>
+
+    <declare-styleable name="ListItemView">
+        <attr name="hm_icon_src" format="reference"/>
+        <attr name="hm_title" format="string|reference"/>
+        <attr name="hm_dot" format="boolean"/>
+    </declare-styleable>
+
+
+</resources>

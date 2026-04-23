@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+android:background="#fff"
+    tools:context="com.hanmi.mos.index.AnnouncementActivity">
+<!--    <com.hjq.bar.TitleBar-->
+<!--        android:id="@+id/title_bar"-->
+<!--        android:layout_width="match_parent"-->
+<!--        app:title="公告"-->
+<!--        android:layout_height="wrap_content"/>-->
+    <com.hjq.bar.TitleBar
+        app:layout_constraintTop_toTopOf="parent"
+        android:id="@+id/title_bar"
+        android:layout_width="match_parent"
+        app:title="公告"
+        app:childVerticalPadding="8dp"
+        app:lineVisible="false"
+        android:layout_height="wrap_content"/>
+    <com.hanmi.common.widgets.HMWebView
+        android:id="@+id/web_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

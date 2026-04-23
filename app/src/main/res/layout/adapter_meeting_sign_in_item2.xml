@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="36dp"
+    android:gravity="center_vertical"
+    tools:viewBindingIgnore="true">
+
+
+    <TextView
+        android:id="@+id/name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.2"
+        android:textColor="#333333"
+        android:gravity="center"
+        android:textSize="12sp"
+        tools:text="吴青山" />
+
+    <View
+        android:layout_width="1dp"
+        android:background="#f4f4f4"
+        android:layout_height="match_parent"/>
+
+    <TextView
+        android:id="@+id/hospital_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.35"
+        android:textColor="#333333"
+        android:textSize="12sp"
+        android:gravity="center"
+        tools:text="广州市第一人民医院" />
+    <View
+        android:layout_width="1dp"
+        android:background="#f4f4f4"
+        android:layout_height="match_parent"/>
+
+    <TextView
+        android:id="@+id/hospital_dept"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.2"
+        android:textColor="#333333"
+        android:textSize="12sp"
+        android:gravity="center"
+        tools:text="消化科" />
+
+    <View
+        android:layout_width="1dp"
+        android:background="#f4f4f4"
+        android:layout_height="match_parent"/>
+<!--    <TextView-->
+<!--        android:id="@+id/job_title"-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_weight="0.15"-->
+<!--        android:textColor="#333333"-->
+<!--        android:textSize="14sp"-->
+<!--        tools:text="副主任医师" />-->
+<!--    <View-->
+<!--        android:layout_width="1dp"-->
+<!--        android:background="#f4f4f4"-->
+<!--        android:layout_height="match_parent"/>-->
+
+    <TextView
+        android:id="@+id/phone_number"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.25"
+        android:textColor="#333333"
+        android:gravity="center"
+        android:textSize="12sp"
+        tools:text="13866229900" />
+</androidx.appcompat.widget.LinearLayoutCompat>

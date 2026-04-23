@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    >
+
+
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:layout_marginTop="15dp"
+        android:layout_width="match_parent"
+        android:layout_marginHorizontal="16dp"
+        android:background="@drawable/shape_search_keyword_bg"
+        android:orientation="horizontal"
+        android:layout_height="36dp">
+
+        <ImageView
+            android:layout_marginStart="12dp"
+            android:layout_gravity="center_vertical"
+            android:layout_width="14dp"
+            android:src="@drawable/search_keyword"
+            android:layout_height="14dp"/>
+
+        <EditText
+            android:id="@+id/keyword"
+            android:layout_width="match_parent"
+           android:paddingHorizontal="10dp"
+            android:hint="活动编号查询"
+            android:textColor="#1A1A1A"
+            android:textSize="14sp"
+            android:gravity="center_vertical"
+            android:maxLines="1"
+            android:textColorHint="#767676"
+            android:background="@android:color/transparent"
+            android:layout_height="match_parent"/>
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+    <com.scwang.smart.refresh.layout.SmartRefreshLayout
+        android:layout_marginTop="15dp"
+        android:id="@+id/refresh_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycler_view"
+            android:layout_width="match_parent"
+            android:layout_marginHorizontal="16dp"
+            android:layout_height="wrap_content"/>
+    </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+
+
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

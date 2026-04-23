@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/signin_bg"
+    tools:context="com.hanmi.fis.index.record.MeetingSignInListActivity">
+
+    <com.hjq.bar.TitleBar
+        android:id="@+id/title_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+        android:fitsSystemWindows="true"
+        app:layout_constraintTop_toTopOf="parent"
+        app:leftIcon="@drawable/nav_white"
+        app:leftIconHeight="24dp"
+        app:leftIconWidth="24dp"
+        app:lineVisible="false"
+        app:title="会议签到表"
+        app:titleColor="#fff" />
+
+    <com.qmuiteam.qmui.layout.QMUIFrameLayout
+        android:id="@+id/top_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:background="#dfdfdf"
+        app:layout_constraintTop_toBottomOf="@id/title_bar"
+        app:qmui_radius="15dp">
+
+        <!-- 保持原有的会议信息表格不变 -->
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:stretchColumns="1">
+
+            <!-- 原有表格内容保持不变 -->
+            <TableRow
+                android:gravity="center_vertical"
+                android:minHeight="35dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_marginEnd="1px"
+                    android:background="#6890FF"
+                    android:gravity="center_vertical"
+                    android:paddingHorizontal="16dp"
+                    android:text="会议名称"
+                    android:textColor="#fff"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/apply_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#6890FF"
+                    android:gravity="center_vertical"
+                    android:paddingHorizontal="16dp"
+                    android:textColor="#fff"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    tools:text="儿童常见病皮肤病-皮疹" />
+            </TableRow>
+
+            <TableRow
+                android:gravity="center_vertical"
+                android:minHeight="35dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_marginEnd="1px"
+                    android:background="#fff"
+                    android:gravity="center_vertical"
+                    android:paddingHorizontal="16dp"
+                    android:text="会议时间"
+                    android:textColor="#333"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/apply_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:background="#fff"
+                    android:gravity="center_vertical"
+                    android:paddingHorizontal="16dp"
+                    android:textColor="#333"
+                    android:textSize="15sp"
+                    tools:text="2023年4月15号" />
+            </TableRow>
+
+            <TableRow
+                android:layout_marginTop="1px"
+                android:gravity="center_vertical"
+                android:minHeight="35dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_marginEnd="1px"
+                    android:background="#fff"
+                    android:gravity="center_vertical"
+                    android:paddingHorizontal="16dp"
+                    android:text="会议地点"
+                    android:textColor="#333"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/apply_address"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:background="#fff"
+                    android:gravity="center_vertical"
+                    android:paddingHorizontal="16dp"
+                    android:textColor="#333"
+                    android:textSize="15sp"
+                    tools:text="北京大学人民医院" />
+            </TableRow>
+
+            <TableRow
+                android:layout_marginTop="1px"
+                android:gravity="center_vertical"
+                android:minHeight="35dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_marginEnd="1px"
+                    android:background="#fff"
+                    android:gravity="center_vertical"
+                    android:paddingHorizontal="16dp"
+                    android:text="会议编号"
+                    android:textColor="#333"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/apply_code"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:background="#fff"
+                    android:gravity="center_vertical"
+                    android:paddingHorizontal="16dp"
+                    android:textColor="#333"
+                    android:textSize="15sp"
+                    tools:text="no007" />
+            </TableRow>
+
+            <TableRow
+                android:layout_marginTop="1px"
+                android:gravity="center_vertical"
+                android:minHeight="35dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_marginEnd="1px"
+                    android:background="#fff"
+                    android:gravity="center_vertical"
+                    android:paddingHorizontal="16dp"
+                    android:text="Team"
+                    android:textColor="#333"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/team"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:background="#fff"
+                    android:gravity="center_vertical"
+                    android:paddingHorizontal="16dp"
+                    android:textColor="#333"
+                    android:textSize="15sp"
+                    tools:text="-" />
+            </TableRow>
+
+            <TableRow
+                android:layout_marginTop="1px"
+                android:gravity="center_vertical"
+                android:minHeight="35dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_marginEnd="1px"
+                    android:background="#fff"
+                    android:gravity="center_vertical"
+                    android:paddingHorizontal="16dp"
+                    android:text="职务"
+                    android:textColor="#333"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/job_position"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:background="#fff"
+                    android:gravity="center_vertical"
+                    android:paddingHorizontal="16dp"
+                    android:textColor="#333"
+                    android:textSize="15sp"
+                    tools:text="副主任医师" />
+            </TableRow>
+        </TableLayout>
+    </com.qmuiteam.qmui.layout.QMUIFrameLayout>
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:id="@+id/header_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/shape_sign_in_header_bg"
+        android:orientation="vertical"
+        app:layout_constraintTop_toBottomOf="@id/top_view">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginVertical="8dp"
+            android:layout_gravity="center_vertical">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_marginStart="10dp"
+                android:src="@drawable/sign_in_person_icon" />
+
+            <TextView
+                android:id="@+id/person_count"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:text="参会人员"
+                android:textColor="#fff"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:background="@drawable/shape_signin_list_rate"
+                android:layout_marginStart="5dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@+id/signInRateText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginEnd="5dp"
+                    android:text="签到率"
+                    android:textColor="#2E70FF"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- 表格表头 - 分为固定列和可滚动列 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <!-- 固定列：姓名 -->
+            <com.qmuiteam.qmui.layout.QMUILinearLayout
+                android:layout_width="80dp"
+                android:layout_height="36dp"
+                android:background="#eef1f5ff"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                app:qmui_hideRadiusSide="bottom"
+                app:qmui_radius="15dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="姓名"
+                    android:textColor="#333333"
+                    android:textSize="14sp" />
+            </com.qmuiteam.qmui.layout.QMUILinearLayout>
+
+            <!-- 可水平滚动的列 -->
+            <HorizontalScrollView
+                android:id="@+id/header_scroll_view"
+                android:layout_width="0dp"
+                android:layout_height="36dp"
+                android:layout_weight="1"
+                android:fillViewport="true"
+                android:overScrollMode="never"
+                android:scrollbars="none">
+
+                <com.qmuiteam.qmui.layout.QMUILinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:background="#eef1f5ff"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    app:qmui_hideRadiusSide="bottom"
+                    app:qmui_radius="15dp">
+
+                    <TextView
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="单位"
+                        android:textColor="#333333"
+                        android:textSize="12sp" />
+
+                    <View
+                        android:layout_width="1dp"
+                        android:layout_height="match_parent"
+                        android:background="#f4f4f4" />
+
+                    <TextView
+                        android:layout_width="80dp"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="科室"
+                        android:textColor="#333333"
+                        android:textSize="14sp" />
+
+                    <View
+                        android:layout_width="1dp"
+                        android:layout_height="match_parent"
+                        android:background="#f4f4f4" />
+
+                    <TextView
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="联系电话"
+                        android:textColor="#333333"
+                        android:textSize="12sp" />
+
+                    <View
+                        android:layout_width="1dp"
+                        android:layout_height="match_parent"
+                        android:background="#f4f4f4" />
+
+                    <!-- 新增：时间列 -->
+                    <TextView
+                        android:layout_width="80dp"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="时间"
+                        android:textColor="#333333"
+                        android:textSize="12sp" />
+
+                    <View
+                        android:layout_width="1dp"
+                        android:layout_height="match_parent"
+                        android:background="#f4f4f4" />
+
+                    <!-- 新增：距离列 -->
+                    <TextView
+                        android:layout_width="80dp"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="距离"
+                        android:textColor="#333333"
+                        android:textSize="12sp" />
+                </com.qmuiteam.qmui.layout.QMUILinearLayout>
+            </HorizontalScrollView>
+        </LinearLayout>
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+    <!-- 表格主体 - 分为固定列和可滚动列 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginBottom="24dp"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/header_view"
+        app:layout_constraintVertical_bias="0">
+
+        <!-- 固定列RecyclerView：姓名 -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycler_view_fixed"
+            android:layout_width="80dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/shape_sign_in_list_bg"
+            android:overScrollMode="never"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/header_view"
+            app:layout_constraintVertical_bias="0" />
+
+        <!-- 可水平滚动的列RecyclerView -->
+        <HorizontalScrollView
+            android:id="@+id/body_scroll_view"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:fillViewport="true"
+            android:overScrollMode="never"
+            android:scrollbars="none">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recycler_view_scrollable"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:background="@drawable/shape_sign_in_list_bg"
+                android:overScrollMode="never" />
+        </HorizontalScrollView>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

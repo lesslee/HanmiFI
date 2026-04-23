@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/menu_container"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:viewBindingIgnore="true"
+    android:paddingHorizontal="16dp"
+    tools:background="#0e2d59"
+    >
+
+    <ImageView
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:id="@+id/icon"
+        android:layout_width="32dp"
+        android:layout_height="32dp"/>
+
+    <TextView
+        android:layout_marginStart="12dp"
+        app:layout_constraintStart_toEndOf="@id/icon"
+        android:id="@+id/menu"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_width="wrap_content"
+        tools:text="飞检任务"
+        android:textColor="#A9C1CD"
+        android:textSize="16sp"
+        android:gravity="center_vertical"
+        android:layout_height="60dp"/>
+
+    <com.qmuiteam.qmui.layout.QMUIFrameLayout
+       android:id="@+id/count_tips_view"
+        app:layout_constraintTop_toTopOf="@id/menu"
+        app:layout_constraintBottom_toBottomOf="@id/menu"
+        app:layout_constraintStart_toEndOf="@id/menu"
+        android:layout_marginStart="8dp"
+        app:qmui_radius="10dp"
+        android:gravity="center"
+        android:background="#44ffffff"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+      >
+
+
+        <TextView
+            android:id="@+id/count_tips"
+            android:layout_width="wrap_content"
+            android:textSize="12sp"
+            android:textColor="#fff"
+            android:layout_gravity="center"
+            tools:text="99"
+            android:layout_height="wrap_content"/>
+
+
+    </com.qmuiteam.qmui.layout.QMUIFrameLayout>
+
+    <ImageView
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:id="@+id/select_icon"
+        android:layout_width="24dp"
+        android:layout_height="24dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

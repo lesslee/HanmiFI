@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.qmuiteam.qmui.layout.QMUILinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#fff"
+    android:minHeight="150dp"
+    android:orientation="vertical"
+    android:padding="16dp"
+    app:qmui_radius="15dp"
+    tools:viewBindingIgnore="true">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            android:id="@+id/activity_topic"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            tools:text="妈咪爱主题会议"
+            android:textColor="#000"
+            android:textSize="14sp"
+            android:textStyle="bold"/>
+
+
+        <ImageView
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_width="wrap_content"
+            android:src="@drawable/meeting_arrow"
+            android:layout_height="wrap_content"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+
+
+    <TextView
+        android:id="@+id/activity_id"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        tools:text="活动编号：HD-23432513514"
+        android:textColor="#666"
+        android:textSize="14sp" />
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_marginTop="4dp"
+        android:layout_width="match_parent"
+        android:orientation="horizontal"
+        android:layout_height="wrap_content">
+
+
+        <TextView
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            android:id="@+id/total_money"
+            android:layout_width="0dp"
+            app:layout_constraintWidth_percent="0.5"
+            android:layout_height="wrap_content"
+
+            tools:text="余额：￥12580"
+            android:textColor="#666"
+            android:textSize="14sp" />
+        <TextView
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/total_money"
+            android:id="@+id/used_money"
+            android:layout_width="0dp"
+
+            android:layout_height="wrap_content"
+            tools:text="已使用：￥80"
+            android:textColor="#666"
+            android:textSize="14sp" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_marginTop="4dp"
+        android:layout_width="match_parent"
+        android:orientation="horizontal"
+        android:layout_height="wrap_content">
+
+
+        <TextView
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            android:id="@+id/apply_date"
+            android:layout_width="0dp"
+            app:layout_constraintWidth_percent="0.5"
+            android:layout_height="wrap_content"
+            tools:text="申请日期：2023-10-23"
+            android:textColor="#666"
+            android:textSize="14sp" />
+        <TextView
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/apply_date"
+            android:id="@+id/end_date"
+            android:layout_width="0dp"
+
+            android:layout_height="wrap_content"
+            tools:text="结束日期：2023-10-26"
+            android:textColor="#666"
+            android:textSize="14sp" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:id="@+id/people_count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        tools:text="人数：4"
+        android:textColor="#666"
+        android:textSize="14sp" />
+
+
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:id="@+id/button_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:layout_marginTop="10dp"
+        android:orientation="horizontal">
+
+        <com.hanmi.common.widgets.RoundedTextView
+            android:layout_width="65dp"
+            android:layout_height="28dp"
+            android:id="@+id/dao_dian"
+            android:gravity="center"
+            android:text="到店"
+            android:textColor="#333"
+            android:textStyle="bold"
+            app:hm_border_color="#ccc"
+            app:hm_border_width="1dp"
+            app:hm_clip_bg_color="#fff"
+            app:hm_radius="14dp" />
+
+        <com.hanmi.common.widgets.RoundedTextView
+            android:id="@+id/wai_mai"
+            android:layout_width="65dp"
+            android:layout_height="28dp"
+            android:layout_marginStart="20dp"
+            android:gravity="center"
+            android:text="外卖"
+            android:textColor="#333"
+            android:textStyle="bold"
+            app:hm_border_color="#ccc"
+            app:hm_border_width="1dp"
+            app:hm_clip_bg_color="#fff"
+            app:hm_radius="14dp" />
+        <com.hanmi.common.widgets.RoundedTextView
+            android:visibility="gone"
+            android:id="@+id/invite"
+            android:layout_width="65dp"
+            android:layout_height="28dp"
+            android:layout_marginStart="20dp"
+            android:gravity="center"
+            android:text="邀请函"
+            android:textColor="#333"
+            android:textStyle="bold"
+            app:hm_border_color="#ccc"
+            app:hm_border_width="1dp"
+            app:hm_clip_bg_color="#fff"
+            app:hm_radius="14dp" />
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+</com.qmuiteam.qmui.layout.QMUILinearLayout>

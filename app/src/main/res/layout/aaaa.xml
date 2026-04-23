@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#ff9090"
+
+    tools:viewBindingIgnore="true">
+
+    <TextView
+        android:layout_marginTop="16dp"
+        android:id="@+id/id1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:text="广州市第一人民医院"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+
+        android:id="@+id/id2"
+        android:layout_marginTop="4dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:text="会议地址：和平饭店"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/id1" />
+
+    <TextView
+        android:id="@+id/id3"
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:text="活动编号：2397498374293487"
+
+        app:layout_constraintTop_toBottomOf="@id/id2" />
+
+    <TextView
+        android:id="@+id/id4"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:gravity="center_vertical"
+        android:text="会议时间：2024-08-01"
+        app:layout_constraintTop_toBottomOf="@id/id3" />
+
+
+    <LinearLayout
+        android:visibility="gone"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@id/id4">
+
+
+        <com.qmuiteam.qmui.layout.QMUIButton
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"
+            android:background="#FD8D2B"
+
+            android:text="结束"
+            android:textColor="#fff"
+            app:qmui_radius="15dp" />
+        <com.qmuiteam.qmui.layout.QMUIButton
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"
+            android:background="#FD8D2B"
+
+            android:text="记录"
+            android:textColor="#fff"
+            app:qmui_radius="15dp" />
+    </LinearLayout>
+
+    <LinearLayout
+
+        android:visibility="gone"
+        android:layout_marginBottom="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:gravity="end"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@id/id4">
+
+
+        <com.qmuiteam.qmui.layout.QMUIButton
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"
+            android:background="#FD8D2B"
+
+            android:text="继续会议"
+            android:textColor="#fff"
+            app:qmui_radius="15dp" />
+
+    </LinearLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

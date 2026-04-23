@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <queries>
+        <package android:name="com.tencent.wework" />
+    </queries>
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" /> <!-- baidu定位用于网络定位 -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" /> <!-- baidu定位 用于访问系统接口提供的卫星定位信息 -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" /> <!-- baidu定位，获取运营商信息，用于支持提供运营商信息相关的接口 -->
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" /> <!-- baidu定位用于访问wifi网络信息，wifi信息会用于进行网络定位 -->
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" /> <!-- 这个权限用于获取wifi的获取权限，wifi信息会用来进行网络定位 -->
+    <!-- <uses-permission android:name="android.permission.READ_PHONE_STATE"/> -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <application
+        android:name="com.hanmi.HMApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/app_logo"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/app_logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.HanmiFI"
+        android:usesCleartextTraffic="true"
+        tools:replace="android:allowBackup"
+        tools:targetApi="34">
+
+
+        <activity
+            android:name="com.hanmi.fis.index.record.SigninListActivity"
+            android:exported="false"
+            android:theme="@style/Theme.HanmiFI" />
+        <activity
+            android:name="com.hanmi.jointcall.JointCallPhotoActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.hanmi.fis.index.MultiAddressMeetingListActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.hanmi.fis.index.record.MapActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.hanmi.fis.index.record.VideoCaptureActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.hanmi.fis.index.record.RecordVideoActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.hanmi.fis.index.record.RecordLecturePhotoActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.hanmi.fis.index.record.MeetingSignInListActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.hanmi.fis.index.record.MeetingSignInActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.hanmi.fis.index.record.LecturerListActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.hanmi.fis.index.record.VideoPlayerActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.hanmi.fis.index.record.RecordAudioActivity"
+            android:exported="false" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.FileProvider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <activity
+            android:name="com.hanmi.mos.index.AnnouncementActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name="com.hanmi.mos.MeiTuanWebActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustPan" />
+        <activity
+            android:name="com.hanmi.mos.index.MealDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.hanmi.mos.index.ExpensesRecordActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.hanmi.mos.work.CurrentLocationActivity"
+            android:exported="false" />
+
+        <meta-data
+            android:name="com.baidu.lbsapi.API_KEY"
+            android:value="Bz2ez6JNal9YZ0osZpizZY7GKMaszUeu" />
+
+        <service
+            android:name="com.baidu.location.f"
+            android:enabled="true"
+            android:process=":remote" />
+
+        <activity
+            android:name="com.hanmi.fis.index.record.RecordPhotoActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.hanmi.fis.index.RecordsActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.hanmi.fis.index.InspectionDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.hanmi.login.AuthenticationActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.hanmi.login.LoginActivity"
+            android:exported="true"
+            android:theme="@style/Theme.App.Starting">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.hanmi.login.MainActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <data android:scheme="65ee64293ace4f7d71979e61" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.hanmi.login.MainActivity2"
+            android:exported="false"
+            android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <data android:scheme="65ee64293ace4f7d71979e61" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

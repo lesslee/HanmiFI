@@ -1,0 +1,51 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.HanmiFI" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+
+        <!-- 如果希望全屏，可以添加以下属性 -->
+        <item name="android:windowFullscreen">true</item>
+        <!-- 如果状态栏颜色需要自定义，也可以设置 -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+
+
+    <style name="Theme.HanmiFI" parent="Base.Theme.HanmiFI">
+
+    </style>
+
+
+    <attr name="page_top_bg" format="reference" />
+
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <!-- Set the splash screen background, animated icon, and animation duration. -->
+
+        <item name="windowSplashScreenBackground">#EDEFFF</item>
+
+
+        <!-- Use windowSplashScreenAnimatedIcon to add either a drawable or an
+             animated drawable. One of these is required. -->
+
+        <item name="windowSplashScreenAnimatedIcon">@drawable/app_logo</item>
+        <!-- Required for animated icons -->
+        <item name="windowSplashScreenAnimationDuration">200</item>
+
+
+        <!-- Set the theme of the Activity that directly follows your splash screen. -->
+        <!-- Required -->
+        <item name="postSplashScreenTheme">@style/Theme.HanmiFI</item>
+    </style>
+    <style name="Theme.App.Splash" parent="Theme.AppCompat.NoActionBar">
+        <!-- Set the splash screen background, animated icon, and animation duration. -->
+
+        <item name="android:windowBackground">@drawable/splash</item>
+        <item name="android:windowFullscreen">true</item>
+
+
+        <!-- Set the theme of the Activity that directly follows your splash screen. -->
+        <!-- Required -->
+<!--        <item name="postSplashScreenTheme">@style/Theme.HanmiFI</item>-->
+    </style>
+
+</resources>

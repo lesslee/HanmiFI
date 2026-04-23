@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.qmuiteam.qmui.layout.QMUIConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#fff"
+    app:qmui_radius="4dp"
+    tools:viewBindingIgnore="true">
+
+    <View
+        android:layout_width="3dp"
+        android:layout_height="0dp"
+        android:background="#5B8EFE"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <TextView
+        android:layout_marginVertical="20dp"
+        android:id="@+id/apply_id"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="12dp"
+        android:textColor="#1A1A1A"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@id/take_photo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+
+        tools:text="活动编号：23492874982743" />
+
+
+    <com.qmuiteam.qmui.layout.QMUIButton
+
+        android:id="@+id/take_photo"
+        android:layout_width="73dp"
+        android:layout_height="27dp"
+        android:layout_marginEnd="15dp"
+        android:background="#5B8EFE"
+        android:text="拍照"
+        android:textColor="#fff"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:qmui_radius="13.5dp" />
+
+
+</com.qmuiteam.qmui.layout.QMUIConstraintLayout>

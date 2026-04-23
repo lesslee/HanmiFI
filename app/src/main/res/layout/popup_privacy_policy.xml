@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:padding="16dp"
+    android:background="@drawable/shape_privacy_policy_bg"
+    android:layout_height="wrap_content">
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/content_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toTopOf="@id/button_view"
+        android:layout_marginBottom="24dp"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:layout_gravity="center_horizontal"
+                android:textSize="16sp"
+                android:text="用户协议"
+                android:textColor="#3d3d3d"
+                android:textStyle="bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:layout_marginTop="16dp"
+                android:id="@+id/content"
+                android:layout_width="match_parent"
+                tools:text="欢迎使用“MO”！我们非常重视您的用户权益和隐私保护。
+                在您使用我们的产品和服务之前，请充分阅读并理解《隐私政策》和《MO平台用户协议》，我们会遵循隐私政策收集、储存、使用和保护您的个人信息，在为您提供更好服务的同时保障您的合法权益。隐私政策中包含有使用第三方服务商SDK的说明，请充分阅读后使用。"
+                android:textColor="#3d3d3d"
+                android:textSize="14sp"
+
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+
+
+    </androidx.core.widget.NestedScrollView>
+
+
+    <LinearLayout
+        android:id="@+id/button_view"
+        android:layout_width="match_parent"
+
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+       >
+
+        <com.hanmi.common.widgets.RoundedTextView
+            android:id="@+id/cancel"
+            android:layout_width="100dp"
+            android:layout_height="40dp"
+
+            app:hm_radius="20dp"
+            android:textColor="#333"
+            android:gravity="center"
+            android:text="拒绝" />
+
+        <Space
+            android:layout_width="30dp"
+            android:layout_height="wrap_content"/>
+
+        <com.hanmi.common.widgets.RoundedTextView
+            android:id="@+id/ok"
+            android:layout_width="100dp"
+
+            android:layout_height="40dp"
+            app:hm_radius="20dp"
+            android:gravity="center"
+            android:textColor="#fff"
+            app:hm_clip_bg_color="#447DFF"
+            android:text="同意" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

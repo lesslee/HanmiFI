@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#fff"
+    tools:context="com.hanmi.fis.index.RecordsActivity">
+
+    <ImageView
+
+        android:id="@+id/top_bg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scaleType="centerCrop"
+        android:src="@drawable/fis_top_bg"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.hjq.bar.TitleBar
+        android:id="@+id/title_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+        app:childVerticalPadding="5dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:leftIcon="@drawable/nav_white"
+        app:lineVisible="false"
+        app:title="记录"
+        app:titleColor="#fff"
+        app:titleSize="18sp" />
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        app:layout_constraintTop_toBottomOf="@id/title_bar"
+      app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        >
+
+        <com.google.android.material.appbar.AppBarLayout
+            android:layout_width="match_parent"
+            android:background="@android:color/transparent"
+            app:liftOnScrollColor="@android:color/transparent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                app:layout_scrollFlags="scroll"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/basic_view"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="32dp"
+                    app:layout_constraintTop_toBottomOf="@id/title_bar">
+
+                    <TextView
+                        android:id="@+id/meeting_address"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        tools:text="会议地址 ：广州市第一人民医院 "
+                        android:textColor="#fff"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@+id/activity_id"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        tools:text="活动编号：8004475660014"
+                        android:textColor="#fff"
+                        android:textSize="12sp"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/meeting_address" />
+
+                    <TextView
+                        android:id="@+id/date"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        tools:text="2023-09-09"
+                        android:textColor="#fff"
+                        android:textSize="12sp"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="@id/activity_id" />
+
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <com.qmuiteam.qmui.layout.QMUILinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:background="#fff"
+                    android:orientation="vertical"
+
+                    app:qmui_hideRadiusSide="bottom"
+                    app:qmui_radius="30dp">
+                    <LinearLayout
+                        android:layout_marginTop="16dp"
+                        android:layout_marginHorizontal="16dp"
+                        android:orientation="horizontal"
+                        android:layout_width="match_parent"
+                        android:gravity="center_vertical"
+                        android:layout_height="wrap_content">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="讲师"
+                            android:textColor="#3d3d3d"
+                            android:textSize="15sp"
+                            />
+                        <com.qmuiteam.qmui.layout.QMUIFrameLayout
+                            android:layout_marginStart="16dp"
+                            android:layout_width="match_parent"
+                            app:qmui_radius="6dp"
+                            app:qmui_borderWidth="1dp"
+                            app:qmui_borderColor="#dfdfdf"
+                            android:layout_height="wrap_content">
+                            <TextView
+                                android:paddingHorizontal="12dp"
+                                android:gravity="center_vertical"
+                                android:minHeight="35dp"
+                                android:id="@+id/lecturer_name"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                tools:text="范晓萱、刘亦菲"
+                                android:textColor="#3d3d3d"
+                                android:textSize="15sp"
+                                />
+                        </com.qmuiteam.qmui.layout.QMUIFrameLayout>
+                    </LinearLayout>
+
+                    <com.qmuiteam.qmui.layout.QMUIFrameLayout
+                        android:layout_marginTop="10dp"
+                        android:layout_marginHorizontal="16dp"
+                        android:layout_width="match_parent"
+                        android:background="#DFDFDF"
+                        app:qmui_radius="14dp"
+                        app:qmui_borderWidth="1px"
+                        app:qmui_borderColor="#DFDFDF"
+                        android:layout_height="wrap_content">
+
+                        <TableLayout
+                            android:layout_gravity="center"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:stretchColumns="1">
+
+                            <TableRow
+                                android:gravity="center_vertical"
+                                android:minHeight="35dp">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="match_parent"
+                                    android:layout_marginEnd="1px"
+                                    android:background="#6890FF"
+                                    android:gravity="center_vertical"
+                                    android:paddingHorizontal="16dp"
+                                    android:text="会议主题"
+                                    android:textColor="#fff"
+                                    android:textSize="15sp"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:id="@+id/apply_title"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:background="#6890FF"
+                                    android:gravity="center_vertical"
+                                    android:paddingHorizontal="16dp"
+                                    android:textColor="#fff"
+                                    android:textSize="15sp"
+                                    android:textStyle="bold"
+                                    tools:text="儿童常见病皮肤病-皮疹" />
+                            </TableRow>
+
+
+
+                            <TableRow
+                                android:layout_marginTop="1px"
+                                android:gravity="center_vertical"
+                                android:minHeight="35dp">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="match_parent"
+                                    android:layout_marginEnd="1px"
+                                    android:background="#fff"
+                                    android:gravity="center_vertical"
+                                    android:paddingHorizontal="16dp"
+                                    android:text="医院"
+                                    android:textColor="#333"
+                                    android:textSize="15sp" />
+
+                                <TextView
+                                    android:id="@+id/hospital_name"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="match_parent"
+                                    android:background="#fff"
+                                    android:gravity="center_vertical"
+                                    android:paddingHorizontal="16dp"
+                                    android:textColor="#333"
+                                    android:textSize="15sp"
+                                    tools:text="北京大学人民医院" />
+                            </TableRow>
+
+                            <TableRow
+                                android:layout_marginTop="1px"
+                                android:gravity="center_vertical"
+                                android:minHeight="35dp">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="match_parent"
+                                    android:layout_marginEnd="1px"
+                                    android:background="#fff"
+                                    android:gravity="center_vertical"
+                                    android:paddingHorizontal="16dp"
+                                    android:text="科室"
+                                    android:textColor="#333"
+                                    android:textSize="15sp" />
+
+
+                                <TextView
+                                    android:id="@+id/hospital_dept"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="match_parent"
+                                    android:background="#fff"
+                                    android:gravity="center_vertical"
+                                    android:paddingHorizontal="16dp"
+                                    android:textColor="#333"
+                                    android:textSize="15sp"
+                                    tools:text="儿科" />
+                            </TableRow>
+
+                            <TableRow
+                                android:layout_marginTop="1px"
+                                android:gravity="center_vertical"
+                                android:minHeight="35dp">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="match_parent"
+                                    android:layout_marginEnd="1px"
+                                    android:background="#fff"
+                                    android:gravity="center_vertical"
+                                    android:paddingHorizontal="16dp"
+                                    android:text="劳务金额"
+                                    android:textColor="#333"
+                                    android:textSize="15sp" />
+
+                                <TextView
+                                    android:id="@+id/labor_amount"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="match_parent"
+                                    android:background="#fff"
+                                    android:gravity="center_vertical"
+                                    android:paddingHorizontal="16dp"
+                                    android:textColor="#333"
+                                    android:textSize="15sp"
+                                    tools:text="100(含税)" />
+                            </TableRow>
+
+                        </TableLayout>
+
+                    </com.qmuiteam.qmui.layout.QMUIFrameLayout>
+                </com.qmuiteam.qmui.layout.QMUILinearLayout>
+            </LinearLayout>
+
+
+
+            <LinearLayout
+                android:layout_marginTop="0dp"
+                android:layout_marginHorizontal="0dp"
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:gravity="center_vertical"
+                android:layout_height="wrap_content"
+                android:background="#fff">
+                <com.qmuiteam.qmui.widget.tab.QMUITabSegment2
+
+                    android:id="@+id/tab_segment"
+                    android:background="#fff"
+                    android:layout_width="match_parent"
+                    android:layout_marginHorizontal="70dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:layout_height="40dp" />
+            </LinearLayout>
+
+
+
+
+        </com.google.android.material.appbar.AppBarLayout>
+
+        <androidx.viewpager2.widget.ViewPager2
+
+           android:paddingTop="10dp"
+            app:layout_behavior="@string/appbar_scrolling_view_behavior"
+            android:background="#fff"
+            android:id="@+id/view_pager"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

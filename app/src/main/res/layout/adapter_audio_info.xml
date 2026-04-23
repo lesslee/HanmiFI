@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.lihang.ShadowLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+
+    android:layout_marginHorizontal="12dp"
+    app:hl_cornerRadius="15dp"
+    app:hl_shadowColor="#12000000"
+    app:hl_shadowLimit="10dp"
+
+
+    tools:viewBindingIgnore="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp">
+
+            <ImageView
+
+                android:id="@+id/play_status_btn"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/play_audio"
+                app:layout_constraintBottom_toBottomOf="@id/audio_view"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@id/audio_view" />
+
+            <ImageView
+                android:id="@+id/delete_audio"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/delete_audio"
+                app:layout_constraintBottom_toBottomOf="@id/audio_view"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <LinearLayout
+                android:id="@+id/audio_view"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="12dp"
+                android:orientation="vertical"
+                app:layout_constraintEnd_toStartOf="@id/delete_audio"
+                app:layout_constraintStart_toEndOf="@id/play_status_btn"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <TextView
+                    android:id="@+id/audio_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:text="12月18日  上午10点38分"
+                    android:textColor="#333333"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp">
+
+                    <TextView
+                        android:id="@+id/duration_time"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        tools:text="00:48/05:36"
+                        android:textColor="#999"
+                        android:textSize="12sp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <com.qmuiteam.qmui.widget.QMUISlider
+                        android:id="@+id/audio_slider"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        app:qmui_slider_bar_thumb_size="0dp"
+                        app:qmui_slider_bar_normal_color="#f5f5f5"
+                        app:qmui_slider_bar_progress_color="#5B8EFE"
+                        android:layout_marginStart="12dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toEndOf="@id/duration_time"
+                        app:layout_constraintTop_toTopOf="parent"
+                  />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+
+
+            </LinearLayout>
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1px"
+            android:background="#d8d8d8" />
+
+        <TextView
+            android:id="@+id/audio_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="12dp"
+            tools:text="也是幼儿比较容易发生的疾病，临床中常见幼儿会发生的消化系统疾病，包括急性胃肠炎、消化不良、腹泻、急性肠炎等，该阶段的幼儿还容易出现吐奶、厌食症、肠痉挛、肠易激综合征等."
+            android:textColor="#666"
+            android:textSize="14sp" />
+
+
+    </LinearLayout>
+
+
+</com.lihang.ShadowLayout>

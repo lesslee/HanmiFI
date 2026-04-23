@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 背景色 -->
+    <item android:drawable="@color/white" />
+    <!-- 图片居中显示 -->
+    <item
+        android:drawable="@drawable/splash"
+        android:gravity="center" />
+</layer-list>

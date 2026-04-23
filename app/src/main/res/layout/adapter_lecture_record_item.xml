@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.qmuiteam.qmui.layout.QMUIConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/container"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:minHeight="76dp"
+    app:qmui_radius="10dp">
+
+    <ImageView
+        android:id="@+id/icon"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:layout_marginStart="15dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:src="@drawable/qian_dao_biao" />
+
+
+    <ImageView
+        android:id="@+id/icon_bg"
+        android:layout_width="119dp"
+        android:layout_height="119dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="-80dp"
+        android:src="@drawable/menu_item_icon_bg_light"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:id="@+id/text_menu_view"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="5dp"
+        android:layout_marginEnd="5dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@id/icon"
+        app:layout_constraintEnd_toStartOf="@+id/action_btn"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/menu_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#333333"
+            android:textSize="14sp"
+            tools:text="会场录音" />
+
+        <TextView
+            android:id="@+id/menu_desc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:textColor="#666666"
+            android:textSize="10sp"
+            tools:text="录音上传成功，点击可继续录音" />
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+    <com.qmuiteam.qmui.layout.QMUIButton
+        android:id="@+id/action_btn"
+        android:layout_width="60dp"
+        android:layout_height="24dp"
+        android:layout_marginEnd="10dp"
+        android:background="#5B8EFE"
+        android:clickable="false"
+        android:textColor="#fff"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:qmui_radius="12dp"
+        tools:text="去拍照" />
+
+</com.qmuiteam.qmui.layout.QMUIConstraintLayout>

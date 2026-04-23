@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.qmuiteam.qmui.layout.QMUIConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#fff"
+    android:orientation="vertical"
+    android:paddingBottom="16dp"
+    app:qmui_radius="15dp"
+    tools:viewBindingIgnore="true">
+
+
+    <LinearLayout
+        android:id="@+id/fj_state"
+        android:layout_width="160dp"
+        android:layout_height="36dp"
+        android:gravity="end|center_vertical"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="6dp"
+            android:text="远程飞检"
+            android:textColor="#1368D6"
+            android:textSize="11sp" />
+
+        <com.hanmi.common.widgets.RoundedTextView
+            android:layout_width="44dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="飞检\n会议"
+            android:textColor="#fff"
+            android:textSize="12sp"
+            app:hm_clip_bg_color="#5B8EFE"
+            app:hm_left_bottom_radius="12dp"
+            app:hm_right_top_radius="12dp" />
+    </LinearLayout>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/hospital_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/hospital_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="12dp"
+            android:gravity="center_vertical"
+            android:textColor="#000"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@id/risk_status"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_goneMarginEnd="0dp"
+            tools:text="妈咪爱主题会议" />
+
+        <TextView
+            android:id="@+id/risk_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textColor="#fff"
+            android:textSize="12sp"
+            android:visibility="gone"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:background="@drawable/risk_low"
+            tools:text="低风险" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <TextView
+        android:id="@+id/meeting_address"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textColor="#666"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="@id/hospital_view"
+        app:layout_constraintEnd_toEndOf="@id/hospital_view"
+        app:layout_constraintTop_toBottomOf="@id/hospital_view"
+        tools:text="会议地址：和平饭店" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/activity_view"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+
+        app:layout_constraintEnd_toEndOf="@id/hospital_view"
+        app:layout_constraintStart_toStartOf="@id/hospital_view"
+        app:layout_constraintTop_toBottomOf="@id/meeting_address"
+        app:layout_goneMarginBottom="16dp"
+        app:layout_goneMarginTop="10dp">
+
+        <TextView
+            android:id="@+id/activity_id"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#666"
+            android:textSize="14sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="活动编号：HD-23432513514" />
+
+        <TextView
+            android:id="@+id/lecturer_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:ellipsize="end"
+            android:gravity="end"
+            android:maxLines="1"
+            android:textColor="#4d4d4d"
+            android:textSize="14sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/activity_id"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="讲师：董宇辉" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/date_view"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toTopOf="@id/operate_view"
+        app:layout_constraintEnd_toEndOf="@id/activity_view"
+        app:layout_constraintStart_toStartOf="@id/activity_view"
+        app:layout_constraintTop_toBottomOf="@id/activity_view">
+
+        <TextView
+            android:id="@+id/date_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#666"
+            android:textSize="14sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="时间：2023-07-08" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <LinearLayout
+
+        android:id="@+id/operate_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="4dp"
+
+        android:gravity="end"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/date_view">
+
+
+        <com.hanmi.common.widgets.RoundedTextView
+            android:id="@+id/end_btn"
+            android:layout_width="73dp"
+            android:layout_height="27dp"
+            android:layout_marginHorizontal="12dp"
+            android:gravity="center"
+            android:text="结束会议"
+            android:textColor="#fff"
+            android:textSize="12sp"
+            android:layout_marginTop="10dp"
+            app:hm_clip_bg_color="#FA5F5A"
+            app:hm_radius="13.5dp" />
+
+        <com.hanmi.common.widgets.RoundedTextView
+            android:id="@+id/record_btn"
+            android:layout_width="73dp"
+            android:layout_height="27dp"
+            android:gravity="center"
+            android:textColor="#fff"
+            android:textSize="12sp"
+            android:layout_marginTop="10dp"
+            app:hm_clip_bg_color="#5B8EFE"
+            app:hm_radius="13.5dp"
+            tools:text="开始记录" />
+
+        <com.hanmi.common.widgets.RoundedTextView
+            android:id="@+id/entry_btn"
+            android:visibility="gone"
+            android:layout_width="73dp"
+            android:layout_height="27dp"
+            android:gravity="center"
+            android:textColor="#fff"
+            android:textSize="12sp"
+            android:layout_marginTop="10dp"
+            app:hm_clip_bg_color="#5B8EFE"
+            app:hm_radius="13.5dp"
+            android:text="进入" />
+
+
+    </LinearLayout>
+
+
+</com.qmuiteam.qmui.layout.QMUIConstraintLayout>

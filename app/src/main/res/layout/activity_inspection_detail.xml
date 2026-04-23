@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+    tools:context="com.hanmi.fis.index.InspectionDetailActivity">
+
+    <com.hjq.bar.TitleBar
+        android:id="@+id/title_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:lineVisible="false"
+        app:rightTitle="记录"
+        app:title="AI分析仅做参考"
+        app:rightTitleColor="#333"
+        app:titleColor="#3D3D3D"
+        app:titleSize="16sp" />
+
+
+    <com.lihang.ShadowLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        app:hl_cornerRadius="9dp"
+        app:hl_shadowColor="#12000000"
+        app:hl_shadowLimit="9dp"
+        >
+        <com.qmuiteam.qmui.layout.QMUIConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:background="#fff"
+            app:qmui_radius="16dp"
+            >
+
+            <ImageView
+                android:id="@+id/risk_icon"
+                android:layout_width="75dp"
+                android:layout_height="75dp"
+                android:layout_marginStart="12dp"
+                tools:src="@drawable/temp1"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/apply_code"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                tools:text="活动编号：238429847"
+                android:textColor="#333"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toTopOf="@id/hospital_name"
+
+                app:layout_constraintStart_toEndOf="@id/risk_icon"
+                app:layout_constraintTop_toTopOf="@id/risk_icon" />
+
+            <TextView
+
+                android:id="@+id/hospital_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="北京解放军医院"
+                android:textColor="#666"
+                android:textSize="12sp"
+                app:layout_constraintBottom_toTopOf="@id/lecturer_name"
+
+                app:layout_constraintStart_toStartOf="@id/apply_code"
+                app:layout_constraintTop_toBottomOf="@id/apply_code" />
+
+            <TextView
+                android:id="@+id/lecturer_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+
+                tools:text="罗永浩"
+                android:textColor="#666"
+                android:textSize="12sp"
+                app:layout_constraintBottom_toBottomOf="@id/risk_icon"
+                app:layout_constraintStart_toStartOf="@id/apply_code"
+                app:layout_constraintTop_toBottomOf="@id/hospital_name" />
+
+            <ImageView
+                android:visibility="gone"
+                android:id="@+id/risk_status_img"
+                android:layout_width="wrap_content"
+                android:layout_height="0dp"
+                android:layout_marginEnd="-14dp"
+                android:src="@drawable/risk_icon_low"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+
+        </com.qmuiteam.qmui.layout.QMUIConstraintLayout>
+
+    </com.lihang.ShadowLayout>
+
+
+    <com.lihang.ShadowLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="10dp"
+        android:layout_marginBottom="32dp"
+        app:hl_cornerRadius="9dp"
+        app:hl_shadowColor="#12000000"
+        app:hl_shadowLimit="9dp"
+        >
+
+        <com.qmuiteam.qmui.layout.QMUILinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#fff"
+            android:orientation="vertical"
+            app:qmui_radius="9dp">
+
+            <com.qmuiteam.qmui.layout.QMUIConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:background="#5B8EFE">
+
+                <TextView
+                    android:id="@+id/inspection_name"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="检查名称"
+                    android:textColor="#fff"
+                    android:textSize="12sp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintWidth_percent="0.2" />
+
+                <TextView
+
+                    android:id="@+id/inspection_content"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="检查内容"
+                    android:textColor="#fff"
+                    android:textSize="12sp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toEndOf="@id/inspection_name"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintWidth_percent="0.6" />
+
+                <TextView
+
+                    android:id="@+id/inspection_result"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="检查结果"
+                    android:textColor="#fff"
+                    android:textSize="12sp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toEndOf="@id/inspection_content"
+                    app:layout_constraintTop_toTopOf="parent" />
+            </com.qmuiteam.qmui.layout.QMUIConstraintLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recycler_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+        </com.qmuiteam.qmui.layout.QMUILinearLayout>
+    </com.lihang.ShadowLayout>
+
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

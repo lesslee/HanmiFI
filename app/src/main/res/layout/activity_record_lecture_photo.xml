@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    android:background="#fff"
+    android:orientation="vertical"
+    tools:context="com.hanmi.fis.index.record.RecordLecturePhotoActivity">
+
+    <com.hjq.bar.TitleBar
+        app:layout_constraintTop_toTopOf="parent"
+        android:id="@+id/title_bar"
+        android:fitsSystemWindows="true"
+        android:layout_width="match_parent"
+        app:titleColor="#000000"
+        app:titleSize="16sp"
+        app:title="会场拍照"
+        app:lineVisible="false"
+        android:layout_height="wrap_content"/>
+
+    <com.qmuiteam.qmui.layout.QMUILinearLayout
+        android:id="@+id/image_capture"
+        android:layout_width="match_parent"
+        app:qmui_radius="15dp"
+        android:background="#F8F8F8"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_marginHorizontal="16dp"
+        android:layout_height="150dp">
+
+        <ImageView
+            android:id="@+id/test"
+            android:layout_width="54dp"
+            android:src="@drawable/video_capture_icon"
+            android:layout_height="54dp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:textSize="12sp"
+            android:textColor="#B0B0B0"
+            android:text="开始拍照"
+            android:layout_height="wrap_content"/>
+
+    </com.qmuiteam.qmui.layout.QMUILinearLayout>
+    <TextView
+        android:id="@+id/record_tips"
+        android:layout_marginStart="21dp"
+        android:layout_marginTop="11dp"
+        android:textColor="#666666"
+        android:textSize="12sp"
+        tools:text="拍照要求：必须全部人头显示在照片中；\n                    拍照时自动记录为会议开始时间，如果想修改会议\n
+                   开始时间结束时手动修改."
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+
+        android:id="@+id/now_location_view"
+        android:layout_width="match_parent"
+        android:minHeight="40dp"
+        android:paddingHorizontal="16dp"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/cell_icon"
+            android:layout_width="17dp"
+            android:layout_height="20dp"
+            app:layout_constraintStart_toStartOf="parent"
+            android:src="@drawable/location_stroke"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+
+            android:id="@+id/gps_address"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:text="定位失败，重新选取"
+            android:textColor="#3d3d3d"
+            android:textSize="15sp"
+            app:drawableEndCompat="@drawable/arrow_right_icon"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toEndOf="@id/cell_icon"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.recyclerview.widget.RecyclerView
+
+            app:layout_constraintTop_toTopOf="parent"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginVertical="24dp"
+            android:id="@+id/recycler_view"
+            android:layout_width="match_parent"
+            app:layout_constraintBottom_toTopOf="@id/back_btn"
+            android:layout_height="0dp"/>
+
+
+        <TextView
+
+            android:id="@+id/back_btn"
+            android:layout_width="match_parent"
+            android:text="返回"
+            android:textColor="#fff"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/shape_blue_gradient_btn_bg"
+            android:textSize="14sp"
+            android:gravity="center"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:layout_height="44dp"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

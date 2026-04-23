@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="#FFFFFF">
+
+    <!-- 固定首列单元格容器 -->
+    <FrameLayout
+        android:id="@+id/first_column_cell"
+        android:layout_width="100dp"
+        android:layout_height="50dp"
+        android:background="#F8F8F8" />
+
+    <!-- 行内横向滚动的单元格 -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/row_recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="50dp" />
+</LinearLayout>

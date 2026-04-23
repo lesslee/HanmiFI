@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#fff"
+    android:orientation="vertical"
+    tools:context="com.hanmi.fis.index.record.RecordVideoActivity">
+
+    <com.hjq.bar.TitleBar
+        app:layout_constraintTop_toTopOf="parent"
+        android:id="@+id/title_bar"
+        android:fitsSystemWindows="true"
+        android:layout_width="match_parent"
+        app:titleColor="#000000"
+        app:titleSize="16sp"
+        app:title="录制视频"
+        app:lineVisible="false"
+        android:layout_height="wrap_content"/>
+
+    <com.qmuiteam.qmui.layout.QMUILinearLayout
+        android:id="@+id/video_capture"
+        android:layout_width="match_parent"
+        app:qmui_radius="15dp"
+        android:background="#F8F8F8"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_marginHorizontal="16dp"
+        android:layout_height="150dp">
+
+        <ImageView
+            android:layout_width="54dp"
+            android:src="@drawable/video_capture_icon"
+            android:layout_height="54dp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:textSize="12sp"
+            android:textColor="#B0B0B0"
+            android:text="开始录制"
+            android:layout_height="wrap_content"/>
+
+    </com.qmuiteam.qmui.layout.QMUILinearLayout>
+    <TextView
+        android:id="@+id/record_tips"
+        android:layout_marginStart="21dp"
+        android:layout_marginTop="11dp"
+        android:textColor="#666666"
+        android:textSize="12sp"
+        android:text="会议人员以及PPT尽可能都拍进去"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginVertical="24dp"
+        android:id="@+id/recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+</androidx.appcompat.widget.LinearLayoutCompat>

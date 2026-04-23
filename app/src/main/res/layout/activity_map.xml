@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#fff"
+    tools:context="com.hanmi.fis.index.record.MapActivity">
+
+
+    <com.baidu.mapapi.map.MapView
+        android:id="@+id/map_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:clickable="true"
+        app:layout_constraintBottom_toTopOf="@id/bottom_sheet_view"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fitsSystemWindows="true"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+
+            android:id="@+id/nav_back"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:paddingStart="16dp"
+            android:src="@drawable/bar_arrows_left_black"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.qmuiteam.qmui.layout.QMUIButton
+            android:id="@+id/confirm"
+            android:layout_width="60dp"
+            android:layout_height="30dp"
+            android:layout_marginEnd="16dp"
+            android:background="#6890FF"
+            android:shadowColor="@android:color/transparent"
+            android:text="选取"
+            android:textColor="#fff"
+            android:textSize="12sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:qmui_radius="15dp"
+            app:qmui_shadowElevation="0dp" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <com.qmuiteam.qmui.widget.QMUIRadiusImageView2
+        android:id="@+id/current_loc"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_margin="12dp"
+        android:layout_marginTop="80dp"
+        android:layout_marginEnd="16dp"
+        android:background="#fff"
+        android:padding="10dp"
+        android:src="@drawable/current_loc_icon"
+        app:layout_constraintBottom_toTopOf="@id/bottom_sheet_view"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:qmui_corner_radius="6dp" />
+
+
+    <com.qmuiteam.qmui.layout.QMUILinearLayout
+
+        android:id="@+id/bottom_sheet_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="#fff"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintHeight_percent="0.45"
+        app:qmui_hideRadiusSide="bottom"
+        app:qmui_radius="24dp">
+
+
+        <com.qmuiteam.qmui.layout.QMUIFrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="36dp"
+            android:layout_margin="16dp"
+            android:background="#e8e8e8"
+            app:qmui_radius="6dp">
+
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/keyword"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@android:color/transparent"
+                android:hint="搜索附近2km地点"
+                android:maxLines="1"
+                android:paddingHorizontal="12dp"
+                android:textColor="#333"
+                android:textSize="12sp" />
+        </com.qmuiteam.qmui.layout.QMUIFrameLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycler_view"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+
+    </com.qmuiteam.qmui.layout.QMUILinearLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

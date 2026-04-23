@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:viewBindingIgnore="true">
+
+
+    <com.qmuiteam.qmui.layout.QMUIFrameLayout
+        android:id="@+id/video_container"
+        app:qmui_radius="15dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        app:layout_constraintTop_toTopOf="parent">
+
+       <!-- <com.shuyu.gsyvideoplayer.video.StandardGSYVideoPlayer
+            android:id="@+id/video_player"
+            android:layout_width="match_parent"
+            android:layout_height="194dp" />-->
+        <com.hanmi.fis.index.record.VideoCoverPlayer
+            android:id="@+id/video_player"
+            android:layout_width="match_parent"
+            android:layout_height="194dp" />
+    </com.qmuiteam.qmui.layout.QMUIFrameLayout>
+
+
+    <TextView
+        android:id="@+id/video_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        tools:text="录制视频1"
+        android:textColor="#333333"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="@id/video_container"
+        app:layout_constraintTop_toBottomOf="@id/video_container" />
+
+    <TextView
+        android:id="@+id/video_delete"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="删除"
+        android:textColor="#333333"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@id/video_container"
+        app:layout_constraintTop_toBottomOf="@id/video_container" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
